@@ -53,9 +53,10 @@ Sallitut oktetit ovat
 252
 Lisäksi muissa kuin viimeissä oktetissa voi käyttää 254 ja 255 arvoja.
 
-Laitemäärän mitoitus
+####Laitemäärän mitoitus
 
 
+Konebittien määrä ratkaisee kuinka monta laitetta verkkoon mahtuu. Jos verkkobittejä on 8 (A-luokka) koneosoitteelle jää 24 bittiä. Osoitteita on silloin 224 kpl. Tässä tapauksessa n. 16 miljoonaa. Koneita verkossa voi kuitenkin olla vain 224 - 2 kpl, koska itse verkolle varataan osoite. Toinen osoite tarvitaan, kun halutaan lähettää sama viesti verkon kaikille koneille.
 
 
 
@@ -80,6 +81,21 @@ IP-OSOITE | VERKON OSOITE | SUUNNATTU LEVITYSOSOITE|
 192.168.253.100/24 | 192.168.253.0 | 192.168.253.255
 83.38.132.1/30 | 83.38.132.0 | 83.38.132.3 
 
+Taulukon  kolmessa ensimmäisessä esimerkissä verkko- ja koneosan raja menee oktetettain. viimeisissä on tehty maksimaalinen aliverkotus. koneosaan jää ainoastaan 2 bittiä. 
+
+* `00` verkko-osoite, 0 desimaalilukuna 
+* `01` koneosoite, 1 desimaalilukuna 
+* `10` koneosoite  2 desimaalilukuna 
+* `11` suunattu levitysosoite, 3 deismaalilukuna 
+
+### yliverkotus 
+yliverkoituksessa (supernetting) yhdistetään peräkkäisiä osoitesarjoja toisiinsa. yleensä tätä tehdään c-luokkien osoteilla. esim käytössä  on 192.168.- alkuisia luokkia.
+
+192.168.0.0/24 ja 192.168.1.0/24 voidaan yhdistään toisiinsa pienentämällä maski 23 bittiin. tällöin syntyy uusi verkko 192.168.0.0/23, jonka verkko-osoite on 192.168.0.0 ja levitysosoite 192.168.1.255. tällöin saadaan aikaiseksi n. 500 koneen verkko. jos bittimäärää maskissa pienennetään 22:een saadaan yhdistettyä 4 peräkkäistä verkkoa yhdeksi 1000 koneen verkoksi. 192.168.0.0, 192.168.1.0 192.168.2.0 ja 192.168.3.0 osoitesarjat voidaan yhdistää keskenään, jolloin saadaan verkko 192.168.0.0/22, jonka verkko-osoite on 192.168.3.255.
+
+>warning: yhdiistäminen pitää aina aloittaa alusta eli esim. verkosta 192.168.0.0. esim verkkojen 192.168.1.0 ja 192.168.2.0 yhdistäminen ei ole mahdollista. suuremman osoite sarjan jakaminen pienempiin verkkoihin on paljon helpompaa. yliverkoituksessa kannattaa käyttää
+
+### 
 
 
 
