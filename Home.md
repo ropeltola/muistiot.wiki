@@ -122,6 +122,10 @@ kun tietokone haluaa lähettää dataa toiselle tietokonelle, se selvittää ens
 3. selvitetään **ARP-kyselyllä**, mikä on vastaanottavan koneen fyysinen osoite.
 4. lähetetään viesti saatuun fyysiseen osoitteeseen
 
+
+![kaavio 2](https://github.com/user-attachments/assets/459731d3-14e9-4f68-9e27-c01824f43b28)
+
+
 ## lähettäjä ja vastaanottaja eri verkoissa 
 
 1. verrataan omaa IP-osoitetta ja maskia toiseen koneen IP-osoitteeseen ja omaan maskiin.
