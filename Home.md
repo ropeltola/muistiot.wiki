@@ -86,7 +86,9 @@ Taulukon  kolmessa ensimmäisessä esimerkissä verkko- ja koneosan raja menee o
 * `00` verkko-osoite, 0 desimaalilukuna 
 * `01` koneosoite, 1 desimaalilukuna 
 * `10` koneosoite  2 desimaalilukuna 
-* `11` suunattu levitysosoite, 3 deismaalilukuna 
+* `11` suunattu levitysosoite, 3 desimaalilukuna 
+
+
 
 ### yliverkotus 
 yliverkoituksessa (supernetting) yhdistetään peräkkäisiä osoitesarjoja toisiinsa. yleensä tätä tehdään c-luokkien osoteilla. esim käytössä  on 192.168.- alkuisia luokkia.
@@ -96,7 +98,10 @@ yliverkoituksessa (supernetting) yhdistetään peräkkäisiä osoitesarjoja tois
 >warning: yhdistäminen pitää aina aloittaa alusta eli esim. verkosta 192.168.0.0. esim verkkojen 192.168.1.0 ja 192.168.2.0 yhdistäminen ei ole mahdollista. suuremman osoite sarjan jakaminen pienempiin verkkoihin on paljon helpompaa. yliverkoituksessa kannattaa käyttää
 
 ### julkiset ja yksityiset osoitteet 
-internetissä tapahtuvassa liikenteessä IP-osoite on ostettava ja rekisteröitävä organisaatiolle. julkisesti näkyvillä palvelemille ja organisaation internettiin yhdistävällä reittitittemellä pitää olla tälläinen **julkinen (public)** osoite. 
+internetissä tapahtuvassa liikenteessä IP-osoite on ostettava ja rekisteröitävä organisaatiolle. julkisesti näkyvillä palvelemille ja organisaation internettiin yhdistävällä reittitittemellä pit
+![kaavio](https://github.com/user-attachments/assets/9f3c7d2e-743c-4c4e-af01-80e6d2187e69)
+![kaavio](https://github.com/user-attachments/assets/a11de742-6dce-447d-884f-c037b8de5e6d)
+ää olla tälläinen **julkinen (public)** osoite. 
 organisaatioiden sisäisissä verkoissa sen sijaan käytetään **yksityisiä (private)** osotteita, joita kukaan ei omista. nämä osoitetteet muutetaan internettiin suuntautuvassa liikenteessä julkisiksi osotteiksi **osoitteenkääntöpalvelu (nat, 
 network address translation)**  avulla. yksityisiä osotteita kutsutaan myös **intranet** osotteiksi. käytettävissä olevat yksityisosotteet ilmenevät seuraavasta taulukosta:
 
