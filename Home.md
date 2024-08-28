@@ -100,6 +100,12 @@ internetissä tapahtuvassa liikenteessä IP-osoite on ostettava ja rekisteröit�
 organisaatioiden sisäisissä verkoissa sen sijaan käytetään **yksityisiä (private)** osotteita, joita kukaan ei omista. nämä osoitetteet muutetaan internettiin suuntautuvassa liikenteessä julkisiksi osotteiksi **osoitteenkääntöpalvelu (nat, 
 network address translation)**  avulla. yksityisiä osotteita kutsutaan myös **intranet** osotteiksi. käytettävissä olevat yksityisosotteet ilmenevät seuraavasta taulukosta:
 
+| luokka | sarjat | 
+| ---|---| 
+A | 10.0.0.0/8
+B | 172.16.0.0/16 - 172.31.0.0/16
+C | 192.168.0.0/24 - 192.168.255.0/24
+
 
 
 
