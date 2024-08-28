@@ -116,6 +116,16 @@ C | 192.168.0.0/24 - 192.168.255.0/24
 
 
 ### looginen ja fyysinen osoite 
+kun tietokone haluaa lähettää dataa toiselle tietokonelle, se selvittää ensin ovatko IP-osoitteet samassa verkossa,
+1. verrataan omaa IP-osoitetta ja maskia toisen koneen IP-osoitteeseen ja omaan maskiin.
+2. jos tuloksena on sama verkko-osa, ollaan samassa verkossa, jolloin lähettäminen onnistuu suoraan.
+3. selvitetään **ARP-kyselyllä**, mikä on vastaanottavan koneen fyysinen osoite.
+4. lähetetään viesti saatuun fyysiseen osoitteeseen
+
+## lähettäjä ja vastaanottaja eri verkoissa 
+
+1. verrataan omaa IP-osoitetta ja maskia toiseen koneen IP-osoitteeseen ja omaan maskiin.
+2.jos tulos ei ole sama, vastaanottaja 
 
 
 
