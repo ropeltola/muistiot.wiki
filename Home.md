@@ -128,7 +128,7 @@ kun tietokone haluaa lähettää dataa toiselle tietokonelle, se selvittää ens
 
 ## lähettäjä ja vastaanottaja eri verkoissa 
 
-1. verrataan omaa IP-osoitetta ja maskia toiseen koneen IP-osoitteeseen ja omaan maskiin.
+1. verrataan omaa IP-osoitetta `192.168.253.100` ja maskia `/24` toiseen koneen IP-osoitteeseen ja omaan maskiin.
 2.jos tulos ei ole sama, vastaanottaja 
 
 
