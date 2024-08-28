@@ -93,9 +93,19 @@ yliverkoituksessa (supernetting) yhdistetään peräkkäisiä osoitesarjoja tois
 
 192.168.0.0/24 ja 192.168.1.0/24 voidaan yhdistään toisiinsa pienentämällä maski 23 bittiin. tällöin syntyy uusi verkko 192.168.0.0/23, jonka verkko-osoite on 192.168.0.0 ja levitysosoite 192.168.1.255. tällöin saadaan aikaiseksi n. 500 koneen verkko. jos bittimäärää maskissa pienennetään 22:een saadaan yhdistettyä 4 peräkkäistä verkkoa yhdeksi 1000 koneen verkoksi. 192.168.0.0, 192.168.1.0 192.168.2.0 ja 192.168.3.0 osoitesarjat voidaan yhdistää keskenään, jolloin saadaan verkko 192.168.0.0/22, jonka verkko-osoite on 192.168.3.255.
 
->warning: yhdiistäminen pitää aina aloittaa alusta eli esim. verkosta 192.168.0.0. esim verkkojen 192.168.1.0 ja 192.168.2.0 yhdistäminen ei ole mahdollista. suuremman osoite sarjan jakaminen pienempiin verkkoihin on paljon helpompaa. yliverkoituksessa kannattaa käyttää
+>warning: yhdistäminen pitää aina aloittaa alusta eli esim. verkosta 192.168.0.0. esim verkkojen 192.168.1.0 ja 192.168.2.0 yhdistäminen ei ole mahdollista. suuremman osoite sarjan jakaminen pienempiin verkkoihin on paljon helpompaa. yliverkoituksessa kannattaa käyttää
 
-### 
+### julkiset ja yksityiset osoitteet 
+internetissä tapahtuvassa liikenteessä IP-osoite on ostettava ja rekisteröitävä organisaatiolle. julkisesti näkyvillä palvelemille ja organisaation internettiin yhdistävällä reittitittemellä pitää olla tälläinen **julkinen (public)** osoite. 
+organisaatioiden sisäisissä verkoissa sen sijaan käytetään **yksityisiä (private)** osotteita, joita kukaan ei omista. nämä osoitetteet muutetaan internettiin suuntautuvassa liikenteessä julkisiksi osotteiksi **osoitteenkääntöpalvelu (nat, 
+network address translation)**  avulla. yksityisiä osotteita kutsutaan myös **intranet** osotteiksi. käytettävissä olevat yksityisosotteet ilmenevät seuraavasta taulukosta:
+
+
+
+
+
+### looginen ja fyysinen osoite 
+
 
 
 
