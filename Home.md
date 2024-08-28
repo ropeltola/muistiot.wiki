@@ -66,9 +66,19 @@ Laitemäärän mitoitus
 verkon osoiteessa kaikki koneosan bitit ovat 0-bittejä. esim luokan verkon verkko-osoite on 192.168.253.0/24 viimeinen oktetti on binäärilukuna 00000000 ja desimaalilukuna 0.
 
 
+#### levitysosoite  
+
+kaikille koneille osoitetut viestit lähetetään IP-osoitteeseen, jonka koneosan kaikki
+bitit ovat 1-bittejä. luokan verkossa se on 192.168.253.255/24, jossa viimeinen oktetti on binäärimuodossa 11111111 ja desimaalimuodossa 255. tästä osoiteesta  käytetään yleisesti nimitystä **broadcast-osoite
 
 
 
+IP-OSOITE | VERKON OSOITE | SUUNNATTU LEVITYSOSOITE|
+|---|---|---|
+10.66.0.62/16 | 10.66.0.0 | 10.66.255.255
+172.18.64.1/16 | 172.18.0.0 | 172.18.255.255
+192.168.253.100/24 | 192.168.253.0 | 192.168.253.255
+83.38.132.1/30 | 83.38.132.0 | 83.38.132.3 
 
 
 
